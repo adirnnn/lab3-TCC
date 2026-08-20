@@ -2,6 +2,9 @@
 
 este repositorio contiene la solucion del laboratorio 3 del curso teoria de la computacion.
 
+## Link a Video
+https://youtu.be/a1KVnABSzUU
+
 ## contenido
 
 - `laboratorio3.py`: programa que convierte expresiones regulares de infix a postfix y construye su arbol sintactico.
